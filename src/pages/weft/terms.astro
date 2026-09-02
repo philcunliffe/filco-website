@@ -1,0 +1,60 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="weft terms of service"
+  description="Terms of service for weft, a private text-message assistant for a small group of friends."
+>
+  <article class="policy">
+    <h1>weft terms of service</h1>
+    <p>
+      weft is a private text-message assistant for a small group of friends, operated by Phil
+      Cunliffe. By texting weft you agree to these terms.
+    </p>
+
+    <h2>Program description</h2>
+    <p>
+      weft sends messages about plans within the group: invitations, confirmations, group chats for
+      an event, and reminders. It does not send marketing.
+    </p>
+
+    <h2>Consent</h2>
+    <p>
+      You receive messages only after agreeing in person and texting weft first. Only numbers on
+      the group's private allowlist are messaged.
+    </p>
+
+    <h2>Message frequency</h2>
+    <p>
+      Varies with the group's plans, typically a few messages a week and more around an event.
+    </p>
+
+    <p><strong>Msg &amp; data rates may apply.</strong></p>
+
+    <h2>Opting out</h2>
+    <p>Reply STOP at any time to stop all messages. Reply START to rejoin.</p>
+
+    <h2>Help</h2>
+    <p>
+      Reply HELP for assistance, or contact Phil at
+      <a href="mailto:phillip.cunliffe@gmail.com">phillip.cunliffe@gmail.com</a>.
+    </p>
+
+    <p>Carriers are not liable for delayed or undelivered messages.</p>
+
+    <p>
+      Effective September 2, 2026. See also the <a href="/weft/privacy">privacy policy</a>.
+    </p>
+  </article>
+</BaseLayout>
+
+<style>
+  .policy {
+    grid-column: 2 / 12;
+    max-width: 72ch;
+  }
+  h2 {
+    margin-top: var(--space-m);
+  }
+</style>
