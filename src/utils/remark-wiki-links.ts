@@ -1,7 +1,10 @@
 import { visit } from 'unist-util-visit';
 import slugify from '@sindresorhus/slugify';
+import { getPublishedNotes } from './published-notes';
 
 export function remarkWikiLinks() {
+  const publishedNotes = getPublishedNotes();
+
   return (tree: any) => {
     visit(tree, 'text', (node, index, parent) => {
       const wikiLinkRegex = /\[\[([^\]]+)\]\]/g;
@@ -25,15 +28,16 @@ export function remarkWikiLinks() {
           });
         }
 
-        // Add the link
+        // Link to published notes only. Anything else stays as plain text.
         const linkText = match[1];
-        const href = `/garden/${slugify(linkText)}`;
+        const slug = publishedNotes.get(slugify(linkText.split('#')[0]));
+        const label = { type: 'text', value: linkText };
 
-        children.push({
-          type: 'link',
-          url: href,
-          children: [{ type: 'text', value: linkText }],
-        });
+        children.push(
+          slug
+            ? { type: 'link', url: `/garden/${slug}/`, children: [label] }
+            : label
+        );
 
         lastIndex = match.index + match[0].length;
       }
