@@ -28,7 +28,7 @@ npm run preview    # look at the finished site
 | `src/layouts/`, `src/components/`  | Shared page parts                                      |
 | `src/styles/global.css`            | Colors, fonts and spacing                              |
 | `public/`                          | Files copied to the site as they are, such as the icon |
-| `wrangler.jsonc`                   | Cloudflare settings                                    |
+| `.node-version`                   | Node version for local and Cloudflare builds           |
 
 ## Put it online
 
