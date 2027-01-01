@@ -7,7 +7,7 @@ script, or separate deployment API token is needed.
 ## Build settings
 
 - Repository: `philcunliffe/filco-website`
-- Production branch: `main` (initial preview uses `about-page-cloudflare`)
+- Production branch: `main` (automatic deployments enabled)
 - Build command: `npm run build`
 - Build output directory: `dist`
 - Root directory: repository root
@@ -15,7 +15,7 @@ script, or separate deployment API token is needed.
 
 A push to the production branch automatically builds and deploys. Pull
 requests can be tested in Pages preview deployments. The initial deployment
-is available at <https://filco-website.pages.dev>.
+is available at <https://filco-website.pages.dev>. The initial preview and the post-merge build both succeeded. Before publishing from another computer, pull the latest main branch with `git pull --ff-only`.
 
 ## Verify before switching domains
 
