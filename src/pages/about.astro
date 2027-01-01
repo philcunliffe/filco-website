@@ -1,14 +1,59 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
+import GardenLayout from "../layouts/GardenLayout.astro";
 ---
 
-<BaseLayout title="About Me">
-  <h1 class="under-construction">Under Construction</h1>
-</BaseLayout>
+<GardenLayout
+  title="About Me"
+  description="Phil Cunliffe is a web developer, a dad, and the founding engineer at Hyperparam. This is the story behind the site."
+>
+  <h1>About Me</h1>
+  <p>
+    Hi, I'm Phil. I build things for the web, and I've been at it since I was a
+    kid. My first website was a Dragon Ball Z fan page: one plain HTML file,
+    written in Notepad. The tools have become a lot more complicated since then,
+    but I still have a soft spot for the simple version of the web.
+  </p>
 
-<style>
-  .under-construction {
-    grid-column: 2 / 12;
-    text-align: center;
-  }
-</style>
+  <h2>What I do</h2>
+  <p>
+    I'm the founding engineer at <a href="https://hyperparam.app">Hyperparam</a
+    >. I studied informatics and human-computer interaction at the University of
+    Washington. Later, at Amazon, I helped create Crowd HTML Elements, a set of
+    web components that lets people build complex tools with just a bit of HTML.
+  </p>
+  <p>
+    I think building cool things on the web should be for everyone, not just
+    companies and developers. I wrote more about that in
+    <a href="/garden/web-components-are-important/"
+      >Web Components are Important</a
+    >.
+  </p>
+
+  <h2>Away from the keyboard</h2>
+  <p>
+    I'm also a dad. Watching my son figure out the world makes me want to figure
+    out more of it myself, so I'm slowly turning into
+    <a href="/garden/becoming-a-maker-for-my-son-and-for-me/"
+      >someone who makes and fixes things</a
+    >. My skills there range from mediocre to terrible, but I'm learning.
+  </p>
+  <p>
+    I also try to keep my phone from eating my day. I like technology that does
+    its job and then gets out of the way, which is how I ended up
+    <a href="/garden/the-smartwatch-is-not-what-you-think/"
+      >using a smartwatch as a dumb phone</a
+    > and
+    <a href="/garden/getting-bus-times-on-my-smartwatch/"
+      >getting bus times on my wrist</a
+    >.
+  </p>
+
+  <h2>About this site</h2>
+  <p>
+    This is my digital garden: a place for notes and essays that grow over time.
+    Some are polished, and plenty are still sprouting. Have a wander through the
+    <a href="/">essays and notes</a>. If something strikes a chord, come say hi
+    on
+    <a href="https://bsky.app/profile/philcunliffe.dev">Bluesky</a>.
+  </p>
+</GardenLayout>

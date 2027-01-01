@@ -5,9 +5,9 @@ import slugify from '@sindresorhus/slugify';
 
 export async function getStaticPaths() {
   const posts = await getCollection('garden');
-  // Filter out posts without titles
+  // Only build published posts that have a title
   return posts
-    .filter((post) => post.data.title)
+    .filter((post) => post.data.publish && post.data.title)
     .map((post) => ({
       params: { slug: slugify(post.data.title as string) },
       props: { post },
