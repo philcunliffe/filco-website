@@ -1,0 +1,11 @@
+{
+  // Static files only, so there is no "main" script. See docs/deployment.md.
+  "name": "filco-website",
+  "compatibility_date": "2026-12-31",
+  // Keep the workers.dev address on, even after custom domains are added.
+  "workers_dev": true,
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page",
+  },
+}
